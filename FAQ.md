@@ -1,0 +1,3 @@
+# Frequently Asked Questions
+## What's the difference between this and Medieval Factions?
+Medieval Factions allows players to simulate sovereign nations in a medieval setting. It has a lot of domain-specific features that cater to roleplay servers. In contrast, MiniFactions is intended to be bare-bones and simplistic in its design. Rather than focusing on many features, MiniFactions will focus on features core to group & territory management plugins.
