@@ -17,6 +17,7 @@
 
 ## Configurability
 - Config
+- Force
 
 ## Localization
 (none yet)
